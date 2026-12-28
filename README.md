@@ -1,12 +1,6 @@
 
 # 2, 3 and 4-Stage Pipeline Architecture
 
-## Contributors
-
-Arnav Gupta (23114010), Krish Singla (23114050), Megh Bhavesh Shah (23114065), Tanay Kapadia (23323044), Vaghasiya Jay (23114104)
-
-Made as a course project for CSC-201 (Computer Organization & Architecture), IITR
-
 ## Objectives
 
 - Designing and implementing a simple processor
